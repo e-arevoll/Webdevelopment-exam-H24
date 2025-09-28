@@ -1,0 +1,212 @@
+#root{
+  background-color: rgb(114, 114, 94);
+  min-height: 100vh;
+  font-family:'Courier New', Courier, monospace;
+
+  /* --- Variables for fonts and buttons --- */
+  --font-color-r: 44;
+  --font-color-g: 44;
+  --font-color-b: 27;
+
+  --font-color: rgb(
+    var(--font-color-r),
+    var(--font-color-g),
+    var(--font-color-b)
+  );
+
+  --font-color-dark: rgb(
+    calc(var(--font-color-r)* 0.7),
+    calc(var(--font-color-g)* 0.7),
+    calc(var(--font-color-b)* 0.7)
+  );
+
+  --font-color-light: rgb(
+    calc(var(--font-color-r)* 1.2),
+    calc(var(--font-color-g)* 1.2),
+    calc(var(--font-color-b)* 1.2)
+  );
+
+  /*   -----   -----   */
+
+  --btn-color-r: 151;
+  --btn-color-g: 151;
+  --btn-color-b: 123;
+
+  --btn-color: rgb(
+    var(--btn-color-r),
+    var(--btn-color-g),
+    var(--btn-color-b)
+  );
+
+  --btn-color-dark: rgb(
+    calc(var(--btn-color-r)* 0.7),
+    calc(var(--btn-color-g)* 0.7),
+    calc(var(--btn-color-b)* 0.7)
+  );
+
+  --btn-color-light: rgb(
+    calc(var(--btn-color-r)* 1.2),
+    calc(var(--btn-color-g)* 1.2),
+    calc(var(--btn-color-b)* 1.2)
+  );
+  /* --- End variables --- */
+
+}
+
+header {
+  margin-top: 4px;
+}
+
+.navbar{
+  background-color: rgb(114, 114, 94);
+  border-bottom: 1px solid rgb(128,128,128);
+  height: 50px;
+  margin-right: 60px;
+
+  ul {
+    list-style-type: none;
+    display: flex;
+  }
+    .navbar__link {
+      margin-right: 16px;
+      color: var(--font-color);
+      text-decoration: none;
+    }
+    .navbar__link:visited {
+      color: var(--font-color-light);
+    }
+    .navbar__link:hover {
+      color: var(--font-color-dark);
+
+    }
+}
+
+.admin-navbar{
+  margin-right: 60px;
+
+  ul {
+    list-style-type: none;
+    display: flex;
+  }
+    .navbar__link {
+      margin-right: 16px;
+      color: var(--font-color);
+      text-decoration: none;
+      border: 1px solid var(--font-color);
+      padding: 4px;
+
+    }
+    .navbar__link:visited {
+      color: var(--font-color-light);
+    }
+    .navbar__link:hover {
+      color: var(--font-color-dark);
+      text-decoration: underline;
+
+    }
+}
+
+
+.article-column,  .user-msg-instruction{
+  background-color:rgb(158, 160, 129);
+  color: rgb(4,36,30);
+  border: 2px solid rgb(4, 36,30);
+  padding: 8px;
+  margin: 4px;
+}
+.article-column__title{
+  font-size:medium;
+  font-weight: bold;
+}
+.article-column__content, .article-column__metadata, p{
+  font-size:small;  
+}
+
+.article-column__id {
+  display: flex;
+  justify-content: end;
+}
+
+.uploaded-image{
+  width: 229px;
+  height: 200px;
+  object-fit:contain;
+}
+
+
+#admin-message__title {
+  display: flex;
+  justify-content: start;
+}
+
+#thought-list-box, #platform-search-result{
+  background-color: rgb(97, 97, 79);
+  width: auto;
+  height: 600px;
+  overflow: auto; 
+  border: 1px solid rgb(128,128,128);
+  margin: 8px;
+  padding: 4px;
+}
+
+#message-paragraph{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: fit-content;
+  background-color:rgb(158, 160, 129);
+  color: var(--font-color);
+  margin: 16px;
+}
+
+.formfield {
+  margin-bottom: 8px;
+}
+
+.formfield__box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: fit-content;
+  margin-bottom: 5px;
+
+}
+#register-form-image {
+  width: 250px;
+}
+
+.formfield__btn {
+  background-color: var(--btn-color);
+  color:rgb(4,36,30);
+  margin: 4px;
+  padding: 4px 12px;
+  border: 1px solid rgb(61,61,43);
+  border-radius: 0px;
+}
+.formfield__btn:hover {
+  background-color: var(--btn-color-dark);
+}
+
+.post-list {
+  background-color: rgb(97, 97, 79);
+  margin: 40px;
+}
+
+label, h3 {
+  color: rgb(4,36,30);
+}
+
+input {
+  background-color: rgb(136, 146, 135);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+  display: flex;
+  justify-content: end;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: rgb(114, 114, 94);
+}

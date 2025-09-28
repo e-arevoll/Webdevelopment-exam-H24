@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrumpVerse API</title>
+    <link rel="stylesheet" type="text/css" href="css/indexApi.css">
+
+</head>
+<body>
+    <div class="container">
+        <header>TrumpVerse API</header>
+        <main>
+            <section>
+              <div>
+                <h3>Endpoints</h3>
+                All posts: <a href="http://localhost:5022/api/thought">http://localhost:5022/api/thought</a><br>
+                Get by Id: <a href="http://localhost:5022/api/thought/1">http://localhost:5022/api/thought/1 (example)</a>
+                </div>
+                <div>
+                    <h3>Posts</h3>
+                    <table class="table">
+                        <tr>
+                          <th>Key</th>
+                          <th>Type</th>
+                          <th>Description</th>
+                        </tr>
+                        <tr>
+                          <td>Id</td>
+                          <td>int</td>
+                          <td>Id of the post</td>
+                        </tr>
+                        <tr>
+                          <td>Title</td>
+                          <td>string</td>
+                          <td>Title of the post</td>
+                        </tr>
+                        <tr>
+                          <td>Content</td>
+                          <td>string</td>
+                          <td>Main content of the post</td>
+                        </tr>
+                        <tr>
+                          <td>Category</td>
+                          <td>string</td>
+                          <td>What kind of post. News, Thought, Public Service Announcement.</td>
+                        </tr>
+                        <tr>
+                          <td>Platform</td>
+                          <td>string</td>
+                          <td>Which platform the post has been published to. Not limited to only one.</td>
+                        </tr>
+                        <tr>
+                          <td>Image</td>
+                          <td>string</td>
+                          <td>Name of the image file</td>
+                        </tr>
+                      </table>
+                </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

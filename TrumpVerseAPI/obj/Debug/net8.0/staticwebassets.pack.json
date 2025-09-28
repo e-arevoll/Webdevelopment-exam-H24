@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/css/indexApi.css",
+      "PackagePath": "staticwebassets/css/indexApi.css"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/activity-1297140_640.png",
+      "PackagePath": "staticwebassets/images/activity-1297140_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/book-25149_640.png",
+      "PackagePath": "staticwebassets/images/book-25149_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/cartoon-1298905_640.png",
+      "PackagePath": "staticwebassets/images/cartoon-1298905_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/cartoon-2026566_640.png",
+      "PackagePath": "staticwebassets/images/cartoon-2026566_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/cartoon-2026571_640.png",
+      "PackagePath": "staticwebassets/images/cartoon-2026571_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/fist-1294353_640.png",
+      "PackagePath": "staticwebassets/images/fist-1294353_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/presidential-seal-2287956_640.png",
+      "PackagePath": "staticwebassets/images/presidential-seal-2287956_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/images/tribal-2952490_640.png",
+      "PackagePath": "staticwebassets/images/tribal-2952490_640.png"
+    },
+    {
+      "Id": "/Applications/Coding/previous-exams/Eksamen-kandidat48/TrumpVerseAPI/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.TrumpVerseAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.TrumpVerseAPI.props",
+      "PackagePath": "build\\TrumpVerseAPI.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.TrumpVerseAPI.props",
+      "PackagePath": "buildMultiTargeting\\TrumpVerseAPI.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.TrumpVerseAPI.props",
+      "PackagePath": "buildTransitive\\TrumpVerseAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
